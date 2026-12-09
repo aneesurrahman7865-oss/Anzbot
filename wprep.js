@@ -7,7 +7,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 /* ══════════════ CONFIG ══════════════ */
-const BOT_TOKEN = 'token dal';
+const BOT_TOKEN = '8853688347:AAG78GBwKiNq1_Dx6U1wac6NMIQZsoiPbys';
 const DELAY_MS = 1200;      // gap between individual reports
 const MAX_BATCH = 30;       // targets per run
 const MAX_REPS = 100;       // reports per target
